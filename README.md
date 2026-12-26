@@ -1,4 +1,4 @@
-# Hi, I'm Daniel — OatruDev 👋
+# Hi, I'm Oatru 👋
 
 I build **practical, self-contained tools** around my hobbies, mostly
 **Magic: The Gathering**, data and applied AI. My engineering philosophy:
